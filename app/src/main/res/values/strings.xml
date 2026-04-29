@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">APP6_25_26</string>
+    <string name="title_main_screen">Calculadora amb 2 pantalles</string>
+    <string name="title_student_name">David Saltiveri Civit</string>
+    <string name="message_ready">Introdueix 2 números i selecciona una operació.</string>
+    <string name="message_calculated">Operació preparada i resultat enviat a la segona pantalla.</string>
+    <string name="message_no_result">No hi ha cap resultat per mostrar.</string>
+    <string name="hint_first_number">Primer número</string>
+    <string name="hint_second_number">Segon número</string>
+    <string name="label_operations">Operacions disponibles</string>
+    <string name="label_first_number">primer número</string>
+    <string name="label_second_number">segon número</string>
+    <string name="operation_add">+ Suma</string>
+    <string name="operation_subtract">- Resta</string>
+    <string name="operation_multiply">× Multiplicació</string>
+    <string name="operation_divide">/ Divisió</string>
+    <string name="operation_power">^ Potència</string>
+    <string name="operation_mod">mod Residu</string>
+    <string name="operation_combination">Combinacions</string>
+    <string name="operation_root">Arrel</string>
+    <string name="button_calculate">Calcular</string>
+    <string name="button_clear_all">Esborrar-ho tot</string>
+    <string name="button_exit_app">Tancar aplicació</string>
+    <string name="button_back">Tornar a la primera pantalla</string>
+    <string name="error_empty_value">Cal introduir el %1$s.</string>
+    <string name="error_invalid_value">El %1$s no és vàlid. Introdueix un número sencer.</string>
+    <string name="error_out_of_range">El %1$s ha de ser entre -99999 i 99999.</string>
+    <string name="error_choose_operation">Has de seleccionar una operació.</string>
+    <string name="error_division_by_zero">No es pot dividir per zero.</string>
+    <string name="error_mod_by_zero">No es pot fer el mod per zero.</string>
+    <string name="error_result_too_large">El resultat és massa gran o no es pot representar.</string>
+    <string name="error_combination_requires_non_negative">Les combinacions només accepten números enters no negatius.</string>
+    <string name="error_combination_order">En combinacions, el primer número ha de ser més gran o igual que el segon.</string>
+    <string name="error_zero_root_index">Index de l arrel no pot ser zero.</string>
+    <string name="error_negative_root_index">Index de l arrel ha de ser positiu.</string>
+    <string name="error_even_root_negative">No es pot fer una arrel parella d un número negatiu.</string>
+</resources>
